@@ -1,0 +1,19 @@
+---
+summary:
+  name: helloredio
+  author: Szymon
+  info: V12 cobalt blue and CNC red
+colors:
+  PRIMARY1:   0xF2F5FF
+  PRIMARY2:   0x0B1222
+  PRIMARY3:   0x304A7D
+  SECONDARY1: 0x7EA4F4
+  SECONDARY2: 0x1C2C49
+  SECONDARY3: 0x101B30
+  FOCUS:      0xEE5570
+  EDIT:       0x91B4FF
+  ACTIVE:     0x3457A0
+  WARNING:    0xFFCE73
+  DISABLED:   0x8B9AB7
+  QM_BG:      0x101B30
+  QM_FG:      0xF2F5FF
