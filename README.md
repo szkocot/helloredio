@@ -60,3 +60,7 @@ To regenerate the artwork on macOS, run from this directory:
 ```sh
 swift -module-cache-path /private/tmp/helloredio-swift-cache tools/render.swift
 ```
+
+## License
+
+The original theme, artwork and accompanying tools are licensed under the [MIT License](LICENSE). EdgeTX, GPSQR and any other third-party materials retain their own licenses.
